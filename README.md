@@ -1,20 +1,73 @@
+# Hi, I'm Eshel Eyni 👋
 
-<h1 align="center">Hi there I'm Eshel Eyni 👋</h1>
+Full-stack developer. I build Node.js and Python back ends, and front ends in Angular, React, and Vue.
 
-- 🧲 A people's person and a tech lover. Autodidact, ambitious, and a team player!
-- 🏆 I’m currently working on Symphony - an awesome Spotify clone. **check it out**, 👉 [Chirper](https://github.com/EshelEyni/Chirper)
-- 👨‍🎓 I’m currently learning React and Typescript.
-- 👯 I’m looking to collaborate on React projects.
-- 📫 How to reach me: **esheleyni@gmail.com**
-- ⚡ Fun fact: A cinema a literature enthusiastic, ask me about it!
-- 💚 Program, art and anything smart.
+I care a lot about writing clean, maintainable code and building applications with a solid architecture. I try to think beyond simply getting a feature to work. I want the code to be easy to understand, extend, and maintain over time.
 
+One of the things I enjoy most about software development is taking a project from an empty folder all the way to production. I enjoy the entire process, from making architectural decisions and designing APIs to building the user interface, solving technical challenges, and handling deployment. There is something particularly satisfying about turning an idea into a working product that people can actually use.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/eshel-eyni-71982b220/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/ori-ben-amram" height="30" width="40" /></a>
-</p>
+📍 Rosh HaAyin, Israel · 💼 Open to full-stack roles · 📫 esheleyni@gmail.com
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+---
 
+## Featured projects
+
+### 📸 [Snapshot](https://github.com/EshelEyni/Snapshot) — Angular + Node.js · [Live demo](https://kceli.esheleyni.com/home)
+An Instagram-style social app. I was the main developer, front end and back end.
+- Angular front end with **NgRx** Store and Effects, **RxJS** streams, and route guards.
+- **Node.js / Express** REST API with SQL.
+- Real-time chat and notifications over **Socket.IO**.
+- Image upload with crop and filters, stories, likes, comments, hashtags, and location tags.
+
+`Angular` `NgRx` `RxJS` `TypeScript` `Node.js` `Express` `Socket.IO` `SQLite`
+
+### ✍️ [Roza](https://github.com/EshelEyni/Roza) — Node.js + React · [Live demo](https://roza.esheleyni.com/)
+A platform for writers and readers. I designed and built it end to end.
+- Layered **Node.js / Express** REST API in TypeScript, with MongoDB.
+- JWT in HTTP-only cookies, OAuth, and input sanitization middleware.
+- **MCP server** with 27 tools, so Claude and ChatGPT agents can work with user data. Every agent edit waits for the author's approval.
+- AI reading companion and AI copy editing with the OpenAI API.
+- Runs on the web, as a PWA, and as an Electron desktop app.
+- Includes [RozaReader](https://github.com/EshelEyni/roza-reader): an EPUB reader with local AI narration. The Node.js server runs a Python text-to-speech service and ffmpeg as child processes.
+
+`Node.js` `TypeScript` `Express` `MongoDB` `React` `MCP` `OAuth` `Python` `Electron` `Docker` `Jest`
+
+### ⚔️ [Fatal Combat](https://github.com/EshelEyni/fatal-combat) — Python + Vue
+A real-time online fighting game. Python **FastAPI** back end, with battles synced over WebSockets.
+
+`Python` `FastAPI` `SQLModel` `WebSockets` `Vue 3` `TypeScript` `Docker`
+
+### 🥗 [Kceli](https://github.com/EshelEyni/Kceli) — React + Node.js 
+A health-tracking app. It estimates meal calories with the OpenAI API.
+
+`React` `TypeScript` `Node.js` `Express` `MongoDB` `OpenAI API`
+
+---
+
+## Work experience
+
+- **qbiq** — Full Stack Developer. AI-powered real-estate planning platform. Python back end, Vue/TypeScript front end. Led the work of 2 developers and owned CI/CD (GitHub Actions, AWS S3).
+- **Webiks** — Full Stack Developer. Real-time, low-latency application for a defense product (Node.js, TypeScript, React, Electron).
+- **IDMR Solutions** — Full Stack Developer. Modernized a 20-year-old aviation platform. Wrote T-SQL stored procedures in SQL Server.
+
+---
+
+## Tech stack
+
+| Area | Tools |
+| --- | --- |
+| **Back end** | Node.js, Express, Python, FastAPI, REST APIs, WebSockets, Socket.IO, OAuth, JWT |
+| **Front end** | Angular, NgRx, RxJS, React, Redux, Vue, TypeScript, JavaScript, HTML, SCSS |
+| **Databases** | MongoDB, SQL Server (T-SQL), SQLite |
+| **DevOps & tools** | Docker, GitHub Actions, AWS S3, Git, Jest, Playwright, Electron |
+| **AI** | MCP servers, OpenAI API, Claude Code |
+
+🌱 Currently learning **C**.
+
+---
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Eshel_Eyni-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eshel-eyni-71982b220/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-esheleyni.com-222?logo=google-chrome&logoColor=white)](https://www.esheleyni.com/)
+[![Email](https://img.shields.io/badge/Email-esheleyni%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:esheleyni@gmail.com)
