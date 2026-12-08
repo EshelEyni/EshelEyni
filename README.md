@@ -28,7 +28,7 @@ A platform for writers and readers. I designed and built it end to end.
 - **MCP server** with 27 tools, so Claude and ChatGPT agents can work with user data. Every agent edit waits for the author's approval.
 - AI reading companion and AI copy editing with the OpenAI API.
 - Runs on the web, as a PWA, and as an Electron desktop app.
-- Includes [RozaReader](https://github.com/EshelEyni/roza-reader): an EPUB reader with local AI narration. The Node.js server runs a Python text-to-speech service and ffmpeg as child processes.
+- Includes an EPUB reader with local AI narration. The Node.js server runs a Python text-to-speech service and ffmpeg as child processes.
 
 `Node.js` `TypeScript` `Express` `MongoDB` `React` `MCP` `OAuth` `Python` `Electron` `Docker` `Jest`
 
